@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+.hero {
+  height: 100vh;
+  text-align: center;
+  padding-top: 150px;
+}
+
+h1 {
+  letter-spacing: 6px;
+  opacity: 0;
+}
+
+.stats p {
+  opacity: 0;
+  margin: 10px;
+}
+
+.box {
+  width: 200px;
+  height: 100px;
+  background: red;
+  margin: 50px auto;
+}
+
+.space {
+  height: 200vh;
+}
